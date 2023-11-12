@@ -1,4 +1,4 @@
-Welcome to the group1-e2e-automation wiki!
+#Pruebas E2E en Ghost
 
 ## Funcionalidades
 * Gestor de usuarios 
@@ -39,7 +39,8 @@ A continuación se detalla en la siguiente tabla los escenarios creados por func
 | |20. Crear un Tag exitoso (interno) |
 | |21. Crear un Tag exitoso (Con meta-data) |
 
-## Pros y contras del uso de Kraken & Puppeter
+## Ventajas y desventajas del uso de Kraken & Puppeter
+Las dos herramientas implementadas para la ejecución de pruebas sobre el sitio web de ghost fueron: Kraken & Puppeter. 
 
 |Herramienta| Ventajas| Desventajas|
 |-|-|-|
