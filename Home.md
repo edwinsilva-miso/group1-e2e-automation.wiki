@@ -1,4 +1,4 @@
-#Pruebas E2E en Ghost
+# Pruebas E2E en Ghost
 
 ## Funcionalidades
 * Gestor de usuarios 
