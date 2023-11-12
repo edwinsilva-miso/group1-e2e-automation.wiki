@@ -79,7 +79,7 @@ Las dos herramientas implementadas para la ejecución de pruebas sobre el sitio 
 |Herramienta| Ventajas| Desventajas|
 |-|-|-|
 |Kraken| * La lógica para el buscado de etiquetas se puede reutilizar, evitando la duplicación de código | * Para los archivos .feature se pueden crear varios pero a la hora de correr los test genera un error, esto provoca que todos los escenarios se encuentren en un solo archivo|
-| | * Se crean múltiples flujos simultáneas que puede generar alta concurrencia de ventanas llegando a generar problemas|
+| | | * Se crean múltiples flujos simultáneas que puede generar alta concurrencia de ventanas llegando a generar problemas|
 
 |Herramienta| Ventajas| Desventajas|
 |-|-|-|
