@@ -14,8 +14,8 @@ A continuación se detalla en la siguiente tabla los escenarios creados por func
 |-|-|
 |Gestor de usuarios| |
 | | 1. Inicio de sesión|
-| | 2. Cambiar contraseña|
-| | 3. Cambiar nombre de usuario|
+| | 2. Inicio de sesión fallido (En blanco)|
+| | 3. Inicio de sesión fallido (Datos erronéos)|
 | | 4. Cerrar Sesión|
 | Gestor de Posts| |
 | | 5. Crear post al instante|
