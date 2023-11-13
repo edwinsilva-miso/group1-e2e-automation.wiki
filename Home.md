@@ -51,11 +51,11 @@ A continuación se detalla en la siguiente tabla los escenarios creados por func
 | Gestor de Posts| |
 | | 5. Crear post al instante|
 | | 6. Crear borrador de Post|
-| | 7. Programar publicación de post |
-| | 8. Visualizar post |
+| | 7. Editar post |
+| | 8. Des-publicar post  |
 | Gestor de Páginas||
 | |9. Crear página con publicación al instante | 
-| |10. Previsualización de una página que se está creando | 
+| |10. Crear borrador de pagina | 
 | |11. Editar página | 
 | |12. Des-publicar página  | 
 | Gestor de Staff (Miembros)|| 
