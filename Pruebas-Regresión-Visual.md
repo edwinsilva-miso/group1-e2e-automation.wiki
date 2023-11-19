@@ -12,7 +12,6 @@ Ghost representa una potente aplicación diseñada para permitir a los editores 
 5. **Gestor de Tags:** Implica la gestión completa de etiquetas en el sitio web de Ghost, abarcando su creación, edición, consulta y eliminación. Es importante señalar que estas etiquetas no se limitan únicamente a su aplicación en las publicaciones, sino que también pueden ser implementadas en otros elementos como páginas, publicaciones y perfiles de miembros.
 
 A continuación se detalla en la siguiente tabla los escenarios creados por cada funcionalidad y en que versión se realizaron:
-
 | Funcionalidad | Escenario |  Versión 5.7 | Versión 4.4 | Versión 3.42|
 |-|-|- |- |- |
 | Gestor de usuarios| | | | |
@@ -40,12 +39,14 @@ A continuación se detalla en la siguiente tabla los escenarios creados por cada
 | |Crear miembro fallido (Correo ya existente de un miembro) | ✔️| | |
 | Gestor de Tags||| | |
 | | Crear un Tag fallido (No se llena el formulario) | ✔️| ✔️| |
-| | Crear un Tag exitoso (Público) | ✔️| ✔️| |
+| | Crear un Tag exitoso (Público) | ✔️| ✔️| ✔️|
 | | Crear un Tag exitoso (interno) | ✔️| ✔️| |
-| | Crear un Tag exitoso (Con meta-data) | ✔️| ✔️| |
-| | Crear un Tag exitoso (Con X) | ✔️| | |
-| | Crear un Tag exitoso (Con Facebook) | ✔️| | |
+| | Crear un Tag exitoso (Con meta-data) | ✔️| ✔️| ✔️|
+| | Crear un Tag exitoso (Con X) | ✔️| | ✔️|
+| | Crear un Tag exitoso (Con Facebook) | ✔️| | ✔️|
 | | Crear un Tag exitoso (Con inyección de código) | ✔️| | |
+| | Editar un Tag exitoso (Público) | ✔️| | ✔️|
+| | Eliminar un Tag exitoso (Público) | ✔️| | ✔️|
 
 ## Ventajas y desventajas de Backstop y Resemble
 
