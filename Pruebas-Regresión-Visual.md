@@ -53,4 +53,4 @@ A continuación se detalla en la siguiente tabla los escenarios creados por cada
 
 | | Ventajas| Desventajas|
 |-|-|-|
-|Resemble| | |
+|Resemble| Resemble.js ofrece una ventaja significativa al mantener una imagen base de la pantalla y compararla con la captura de pantalla actual durante la ejecución de la prueba. Si se identifica cualquier discrepancia visual que supere el porcentaje de tolerancia establecido, la prueba se considera fallida. Esta característica garantiza una detección precisa de cambios visuales en cada ejecución de prueba, asegurando así la integridad visual del sistema.| Con el objetivo de abordar problemas de rendimiento, esta herramienta ha sido diseñada para que, de forma predeterminada, el algoritmo de comparación omita píxeles cuando el ancho o alto de la imagen es superior a 1200 píxeles. Esto mejora la eficiencia en la evaluación visual, especialmente en imágenes de mayor tamaño, garantizando un proceso más rápido y eficaz. Esto provocando que imágenes que superen esta cantidad de pixeles no tengan una comparación óptima |
