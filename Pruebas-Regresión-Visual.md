@@ -48,7 +48,9 @@ A continuación se detalla en la siguiente tabla los escenarios creados por cada
 | | Editar un Tag exitoso (Público) | ✔️| | ✔️|
 | | Eliminar un Tag exitoso (Público) | ✔️| | ✔️|
 
-NOTA: Es importante destacar que las pruebas de escenario para la versión 4.44 fueron ejecutadas mediante Kraken y se encuentran en el directorio ./src/kraken/feature. Los archivos de estas pruebas llevan el sufijo _v4.feature (por ejemplo: crear_borrador_post_v4.feature). En cambio, las pruebas de escenario para la versión 3.42 se desarrollaron utilizando Puppeteer y se hallan en el directorio ./src/puppeteer. Estas pruebas están organizadas en carpetas por funcionalidad, y los nombres de dichas carpetas finalizan con la palabra "Old" (por ejemplo: testPagesOld).
+**NOTA**: Es importante destacar que las pruebas de escenario para la versión 4.44 fueron ejecutadas mediante Kraken y se encuentran en el directorio ./src/kraken/feature. Los archivos de estas pruebas llevan el sufijo _v4.feature (por ejemplo: crear_borrador_post_v4.feature). 
+
+En cambio, las pruebas de escenario para la versión 3.42 se desarrollaron utilizando Puppeteer y se hallan en el directorio ./src/puppeteer. Estas pruebas están organizadas en carpetas por funcionalidad, y los nombres de dichas carpetas finalizan con la palabra "Old" (por ejemplo: testPagesOld).
 
 ## Ventajas y desventajas de Backstop y Resemble
 
