@@ -35,7 +35,7 @@ A continuación se detalla en la siguiente tabla los escenarios creados por cada
 | |Crear miembro fallido (No se llena formulario) | ✔️| |
 | |Crear miembro exitoso  | ✔️| ✔️|
 | |Crear miembro fallido (Correo ya existente de un miembro) | ✔️| |
-| Gestor de Tags|| ✔️| |
+| Gestor de Tags||| |
 | | Crear un Tag fallido (No se llena el formulario) | ✔️| ✔️|
 | | Crear un Tag exitoso (Público) | ✔️| ✔️|
 | | Crear un Tag exitoso (interno) | ✔️| ✔️|
