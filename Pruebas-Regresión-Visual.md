@@ -13,36 +13,39 @@ Ghost representa una potente aplicación diseñada para permitir a los editores 
 
 A continuación se detalla en la siguiente tabla los escenarios creados por cada funcionalidad y en que versión se realizaron:
 
-| Funcionalidad | Escenario |  Versión 5| Versión 4.4 |
-|-|-|- |- |
-| Gestor de usuarios| | | |
-| | Inicio y cerrar sesión| ✔️| |
-| | Visualizar mi perfil| ✔️| ✔️|
-| Gestor de Posts| | | |
-| | Crear post al instante| ✔️| |
-| | Crear borrador de Post| ✔️| ✔️ |
-| | Programar publicación de post | ✔️| ✔️|
-| | Visualizar post | ✔️| ✔️|
-| Gestor de Páginas|| | |
-| | Crear página con publicación al instante |  ✔️| ✔️|
-| | Crear página con publicación programada |  ✔️| ✔️|
-| | Crear página solo para miembros |  ✔️| |
-| | Crear página solo para miembros pagos|  ✔️| |
-| | Previsualización de una página que se está creando |  ✔️| |
-| | Previsualización de una página en mobile que se está creando |  ✔️| |
-| Gestor de Staff (Miembros)| | | |
-| |Borrar un miembro |  ✔️| |
-| |Crear miembro fallido (No se llena formulario) | ✔️| |
-| |Crear miembro exitoso  | ✔️| ✔️|
-| |Crear miembro fallido (Correo ya existente de un miembro) | ✔️| |
-| Gestor de Tags||| |
-| | Crear un Tag fallido (No se llena el formulario) | ✔️| ✔️|
-| | Crear un Tag exitoso (Público) | ✔️| ✔️|
-| | Crear un Tag exitoso (interno) | ✔️| ✔️|
-| | Crear un Tag exitoso (Con meta-data) | ✔️| ✔️|
-| | Crear un Tag exitoso (Con X) | ✔️| |
-| | Crear un Tag exitoso (Con Facebook) | ✔️| |
-| | Crear un Tag exitoso (Con inyección de código) | ✔️| |
+| Funcionalidad | Escenario |  Versión 5.7 | Versión 4.4 | Versión 3.42|
+|-|-|- |- |- |
+| Gestor de usuarios| | | | |
+| | Inicio y cerrar sesión| ✔️| | |
+| | Visualizar mi perfil| ✔️| ✔️| |
+| Gestor de Posts| | | | |
+| | Crear post al instante| ✔️| | ✔️|
+| | Crear borrador de Post| ✔️| ✔️ | ✔️|
+| | Programar publicación de post | ✔️| ✔️| |
+| | Visualizar post | ✔️| ✔️| |
+| | Editar un post | ✔️| | ✔️|
+| Gestor de Páginas| | | | |
+| | Crear página con publicación al instante |  ✔️| ✔️|  ✔️|
+| | Crear página con publicación programada |  ✔️| ✔️| |
+| | Crear página solo para miembros |  ✔️| | |
+| | Crear página en borrador | ✔️ | |  ✔️|
+| | Crear página solo para miembros pagos|  ✔️| | |
+| | Editar página página en borrador | ✔️ | |  ✔️|
+| | Previsualización de una página que se está creando |  ✔️| | |
+| | Previsualización de una página en mobile que se está creando |  ✔️| | |
+| Gestor de Staff (Miembros)| | | | |
+| |Borrar un miembro |  ✔️| | |
+| |Crear miembro fallido (No se llena formulario) | ✔️| | |
+| |Crear miembro exitoso  | ✔️| ✔️| |
+| |Crear miembro fallido (Correo ya existente de un miembro) | ✔️| | |
+| Gestor de Tags||| | |
+| | Crear un Tag fallido (No se llena el formulario) | ✔️| ✔️| |
+| | Crear un Tag exitoso (Público) | ✔️| ✔️| |
+| | Crear un Tag exitoso (interno) | ✔️| ✔️| |
+| | Crear un Tag exitoso (Con meta-data) | ✔️| ✔️| |
+| | Crear un Tag exitoso (Con X) | ✔️| | |
+| | Crear un Tag exitoso (Con Facebook) | ✔️| | |
+| | Crear un Tag exitoso (Con inyección de código) | ✔️| | |
 
 ## Ventajas y desventajas de Backstop y Resemble
 
