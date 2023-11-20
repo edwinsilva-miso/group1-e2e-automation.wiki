@@ -15,7 +15,7 @@ A continuación se detalla en la siguiente tabla los escenarios creados por cada
 | Funcionalidad | Escenario |  Versión 5.7 | Versión 4.4 | Versión 3.42|
 |-|-|- |- |- |
 | Gestor de usuarios| | | | |
-| | Inicio y cerrar sesión| ✔️| | |
+| | Inicio y cerrar sesión| ✔️| |✔️|
 | | Visualizar mi perfil| ✔️| ✔️| |
 | Gestor de Posts| | | | |
 | | Crear post al instante| ✔️| | ✔️|
