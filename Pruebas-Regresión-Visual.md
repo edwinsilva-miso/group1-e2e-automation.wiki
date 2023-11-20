@@ -62,7 +62,7 @@ En cambio, las pruebas de escenario para la versión 3.42 se desarrollaron utili
 
 | | Ventajas| Desventajas|
 |-|-|-|
-|Backstop| | |
+|Backstop| Esta herramienta incluye una característica esencial conocida como "scrubber" que facilita la comparación de imágenes, especialmente en el desarrollo de la actividad de la semana 6 con un contexto comparativo entre versiones de Ghost. Esta función permite deslizar una imagen sobre otra, proporcionando así una comparación más detallada y precisa entre las dos. | |
 
 
 | | Ventajas| Desventajas|
