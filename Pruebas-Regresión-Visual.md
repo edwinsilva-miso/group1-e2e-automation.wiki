@@ -63,6 +63,11 @@ En cambio, las pruebas de escenario para la versión 3.42 se desarrollaron utili
 | | Ventajas| Desventajas|
 |-|-|-|
 |Backstop| Esta herramienta incluye una característica esencial conocida como "scrubber" que facilita la comparación de imágenes, especialmente en el desarrollo de la actividad de la semana 6 con un contexto comparativo entre versiones de Ghost. Esta función permite deslizar una imagen sobre otra, proporcionando así una comparación más detallada y precisa entre las dos. | |
+||**Fácil instalación**: BackstopJS se destaca por su proceso de instalación sencillo, facilitando su implementación en proyectos sin complicaciones adicionales.||
+||**Bajo uso de lógica de programación**: BackstopJS minimiza la necesidad de una lógica de programación extensa al basarse principalmente en el formato JSON. Este enfoque simplificado hace que la herramienta sea accesible incluso para aquellos que no son expertos en programación, permitiéndoles aprovechar las pruebas de regresión visual de manera efectiva. ||
+||**Estructura organizada**: En comparación con otras herramientas, como ResembleJS, BackstopJS presenta una estructura más organizada. Esta característica contribuye a una gestión más eficiente de las configuraciones y resultados de las pruebas, lo que es esencial para proyectos complejos con múltiples escenarios de prueba. ||
+||**Configuración para varias resoluciones**: BackstopJS ofrece la versatilidad de ser configurado para ejecutarse en diversas resoluciones de pantalla. Esta capacidad es crucial para abordar las variaciones en los entornos de usuario y garantizar una cobertura exhaustiva de las pruebas en diferentes dispositivos y tamaños de pantalla. ||
+||**Manejo de cookies de sesión**: BackstopJS sobresale al ofrecer un manejo eficaz de las cookies de sesión. Esta característica es especialmente valiosa en situaciones donde se requiere la simulación de interacciones de usuario realistas, como el inicio de sesión. La capacidad de parametrizar variables para el inicio de sesión permite una personalización precisa de las pruebas de regresión visual. ||
 
 
 | | Ventajas| Desventajas|
