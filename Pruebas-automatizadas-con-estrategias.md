@@ -11,39 +11,7 @@ Ghost representa una potente aplicación diseñada para permitir a los editores 
 4. **Gestor de Staff (Miembros):** Una funcionalidad adicional proporcionada por el sitio web Ghost es la administración de los miembros que forman parte de la plataforma. Dentro de las capacidades de gestión que un administrador tiene sobre ellos, se incluyen la creación, edición, consulta de detalles y eliminación. Es importante destacar que la creación de miembros puede llevarse a cabo individualmente o mediante la carga masiva de un grupo de miembros a través de un archivo CSV.
 5. **Gestor de Tags:** Implica la gestión completa de etiquetas en el sitio web de Ghost, abarcando su creación, edición, consulta y eliminación. Es importante señalar que estas etiquetas no se limitan únicamente a su aplicación en las publicaciones, sino que también pueden ser implementadas en otros elementos como páginas, publicaciones y perfiles de miembros.
 
-A continuación se detalla en la siguiente tabla los escenarios creados por cada funcionalidad y la estrategia implementada:
-| Funcionalidad | Escenario | Estrategia|
-|-|-|- |
-| Gestor de usuarios| | |
-| | Inicio y cerrar sesión| |
-| | Visualizar mi perfil| ✔️|
-| Gestor de Posts| ||
-| | Crear post al instante| ✔️|
-| | Crear borrador de Post| ✔️| 
-| | Programar publicación de post | ✔️|
-| | Visualizar post | ✔️|
-| | Editar un post | ✔️|
-| Gestor de Páginas| ||
-| | Crear página con publicación al instante |  ✔️| 
-| | Crear página con publicación programada |  ✔️|
-| | Crear página solo para miembros |  |
-| | Crear página en borrador | ✔️ |
-| | Crear página solo para miembros pagos|  |
-| | Editar página página en borrador | ✔️ |
-| | Previsualización de una página que se está creando |  |
-| | Previsualización de una página en mobile que se está creando |  |
-| Gestor de Staff (Miembros)| ||
-| |Borrar un miembro |  |
-| |Crear miembro fallido (No se llena formulario) | |
-| |Crear miembro exitoso  | ✔️|
-| |Crear miembro fallido (Correo ya existente de un miembro) | |
-| Gestor de Tags|||
-| | Crear un Tag fallido (No se llena el formulario) | ✔️|
-| | Crear un Tag exitoso (Público) | ✔️|
-| | Crear un Tag exitoso (interno) | ✔️|
-| | Crear un Tag exitoso (Con meta-data) | ✔️|
-| | Crear un Tag exitoso (Con X) | ✔️|
-| | Crear un Tag exitoso (Con Facebook) | ✔️|
-| | Crear un Tag exitoso (Con inyección de código) | |
-| | Editar un Tag exitoso (Público) | ✔️|
-| | Eliminar un Tag exitoso (Público) | ✔️|
+
+En el siguiente link podrá encontrar un listado de los escenarios desarrollados, junto con la herramienta implementada y la estrategia que se usó para su desarrollo:
+
+[Link archivo de los 120 escenarios con estrategias](https://uniandes-my.sharepoint.com/:x:/g/personal/s_alarcong_uniandes_edu_co/ETFonrgqsqVOihomnJHQEhEBqSrahNR4sfK5GLRXOfB_ig?e=fnlqNl)
