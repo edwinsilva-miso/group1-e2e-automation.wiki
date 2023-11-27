@@ -15,3 +15,10 @@ Ghost representa una potente aplicación diseñada para permitir a los editores 
 En el siguiente link podrá encontrar un listado de los escenarios desarrollados, junto con la herramienta implementada y la estrategia que se usó para su desarrollo:
 
 [Link archivo de los 120 escenarios con estrategias](https://uniandes-my.sharepoint.com/:x:/g/personal/s_alarcong_uniandes_edu_co/ETFonrgqsqVOihomnJHQEhEBqSrahNR4sfK5GLRXOfB_ig?e=fnlqNl)
+
+
+![image](https://github.com/edwinsilva-miso/group1-e2e-automation/assets/139934363/4362d655-f21b-4a0c-99f6-462351674405)
+![image](https://github.com/edwinsilva-miso/group1-e2e-automation/assets/139934363/625723b3-5bf3-48d0-b4fa-46b4d8c48d78)
+![image](https://github.com/edwinsilva-miso/group1-e2e-automation/assets/139934363/5369e44d-5605-4f65-a211-ae78c843053c)
+![image](https://github.com/edwinsilva-miso/group1-e2e-automation/assets/139934363/187e8413-3400-4515-9255-3b0a2c5dc7ae)
+
