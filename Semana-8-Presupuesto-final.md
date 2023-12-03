@@ -10,4 +10,4 @@ Ghost representa una potente aplicación diseñada para permitir a los editores 
 3. **Gestor de Tags:** Implica la gestión completa de etiquetas en el sitio web de Ghost, abarcando su creación, edición, consulta y eliminación. Es importante señalar que estas etiquetas no se limitan únicamente a su aplicación en las publicaciones, sino que también pueden ser implementadas en otros elementos como páginas, publicaciones y perfiles de miembros.
 
 
-
+Nota: La funcionalidad de Gestor de Profile será trabajada con Kraken pero haciendo uso del patrón Page Object. Las Funcionalidades de Memebers y tag será desarrollado con Puppeteer haciendo uso del patrón GivenWhenThen.
