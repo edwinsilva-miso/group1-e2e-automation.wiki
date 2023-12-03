@@ -16,6 +16,10 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 - VRT
 - Generación de datos (La estrategia de generación de datos será **Aleatoria**
 
+# Video
+
+En el siguiente [enlace](https://youtu.be/4u7PZN-_Lns?si=S7ZfWh1weqSnD4No) se puede encontrar el video con los resultados de la ejecución de las actividades relacionadas.
+
 # Anexos
 
 - [Documento de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/s_alarcong_uniandes_edu_co/EceYVimMh3lKnwL_-U7f5XMBDeS4qiLtwKvFECyDKQdGtg?e=NyfDSW) para el trabajo de las semanas mencionada
