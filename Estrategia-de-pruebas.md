@@ -14,7 +14,7 @@ Dentro de la planeación realizada en el documento final, se establece que las t
 - _Monkeys_
 - E2E
 - VRT
-- Generación de datos (La estrategia de generación de datos será **Aleatoria**
+- Generación de datos (La estrategia de generación de datos será **Aleatoria**)
 
 # Video
 
